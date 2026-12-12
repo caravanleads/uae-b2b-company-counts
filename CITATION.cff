@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+title: "UAE business counts by niche and emirate"
+authors:
+  - name: "Caravan Leads"
+type: dataset
+date-released: 2026-12-12
+license: CC-BY-4.0
+url: "https://github.com/caravanleads/uae-b2b-company-counts"
