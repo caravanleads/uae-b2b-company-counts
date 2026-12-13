@@ -2,68 +2,73 @@ niche,city,companies,with_phone,with_email,with_whatsapp_or_telegram,verified_wh
 Car importers,Dubai,436,428,205,289,140,https://caravanleads.com/car-importers-in-dubai
 Car importers,Ajman,286,284,53,175,139,https://caravanleads.com/car-importers-in-ajman
 Car importers,Abu Dhabi,168,168,41,91,48,https://caravanleads.com/car-importers-in-abu-dhabi
-Car importers,Sharjah,44,44,9,16,12,
+Car importers,Sharjah,44,44,9,16,12,https://caravanleads.com/car-importers-in-sharjah
 Parts & tyres,Ajman,552,552,163,294,204,https://caravanleads.com/auto-parts-tyres-lubricants-in-ajman
 Parts & tyres,Dubai,527,525,146,286,186,https://caravanleads.com/auto-parts-tyres-lubricants-in-dubai
 Parts & tyres,Abu Dhabi,286,286,60,131,103,https://caravanleads.com/auto-parts-tyres-lubricants-in-abu-dhabi
-Parts & tyres,Al Ain,208,207,13,83,78,https://caravanleads.com/auto-parts-tyres-lubricants-in-al-ain
+Parts & tyres,Al Ain,208,207,14,83,78,https://caravanleads.com/auto-parts-tyres-lubricants-in-al-ain
 Parts & tyres,Ras Al Khaimah,139,139,10,45,36,https://caravanleads.com/auto-parts-tyres-lubricants-in-ras-al-khaimah
 Parts & tyres,Sharjah,126,126,13,52,46,https://caravanleads.com/auto-parts-tyres-lubricants-in-sharjah
-Parts & tyres,Umm Al Quwain,69,68,2,30,30,
-Parts & tyres,Sharjah City,68,68,10,41,35,
+Parts & tyres,Umm Al Quwain,69,68,2,30,30,https://caravanleads.com/auto-parts-tyres-lubricants-in-umm-al-quwain
+Parts & tyres,Sharjah City,68,68,10,41,35,https://caravanleads.com/auto-parts-tyres-lubricants-in-sharjah-city
 Car rental,Dubai,546,542,309,401,152,https://caravanleads.com/car-rental-companies-in-dubai
 Car rental,Sharjah City,427,422,86,230,162,https://caravanleads.com/car-rental-companies-in-sharjah-city
 Car rental,Ajman,311,311,81,215,138,https://caravanleads.com/car-rental-companies-in-ajman
 Car rental,Abu Dhabi,309,305,107,192,122,https://caravanleads.com/car-rental-companies-in-abu-dhabi
 Car rental,Al Ain,140,139,9,55,51,https://caravanleads.com/car-rental-companies-in-al-ain
 Car rental,Ras Al Khaimah,119,118,17,60,48,https://caravanleads.com/car-rental-companies-in-ras-al-khaimah
-Car rental,Sharjah,78,78,9,21,18,
-Heavy equipment,Dubai,1241,1234,564,682,390,https://caravanleads.com/heavy-equipment-dealers-in-dubai
+Car rental,Sharjah,78,78,9,21,18,https://caravanleads.com/car-rental-companies-in-sharjah
+Heavy equipment,Dubai,1241,1234,564,682,391,https://caravanleads.com/heavy-equipment-dealers-in-dubai
 Heavy equipment,Ajman,499,497,172,273,185,https://caravanleads.com/heavy-equipment-dealers-in-ajman
 Heavy equipment,Abu Dhabi,270,270,107,145,99,https://caravanleads.com/heavy-equipment-dealers-in-abu-dhabi
-Heavy equipment,Sharjah City,61,61,32,29,14,
-Heavy equipment,Ras Al Khaimah,54,54,19,32,26,
-Heavy equipment,Al Ain,43,42,8,19,16,
-Study agents,Dubai,2479,2435,1196,1549,760,https://caravanleads.com/study-abroad-agents-in-dubai
-Study agents,Abu Dhabi,435,432,199,249,140,https://caravanleads.com/study-abroad-agents-in-abu-dhabi
+Heavy equipment,Sharjah City,61,61,32,29,14,https://caravanleads.com/heavy-equipment-dealers-in-sharjah-city
+Heavy equipment,Ras Al Khaimah,54,54,19,32,26,https://caravanleads.com/heavy-equipment-dealers-in-ras-al-khaimah
+Heavy equipment,Al Ain,43,42,8,19,16,https://caravanleads.com/heavy-equipment-dealers-in-al-ain
+Study agents,Dubai,2479,2435,1196,1563,775,https://caravanleads.com/study-abroad-agents-in-dubai
+Study agents,Abu Dhabi,435,432,199,249,141,https://caravanleads.com/study-abroad-agents-in-abu-dhabi
 Study agents,Sharjah,118,118,50,77,41,https://caravanleads.com/study-abroad-agents-in-sharjah
 Phones,Dubai,848,843,197,530,383,https://caravanleads.com/phone-accessories-dealers-in-dubai
 Phones,Sharjah,254,252,21,141,126,https://caravanleads.com/phone-accessories-dealers-in-sharjah
 Furniture,Abu Dhabi,164,163,52,92,60,https://caravanleads.com/furniture-importers-showrooms-in-abu-dhabi
 Furniture,Dubai,145,145,104,116,42,https://caravanleads.com/furniture-importers-showrooms-in-dubai
 Furniture,Sharjah,122,121,45,80,49,https://caravanleads.com/furniture-importers-showrooms-in-sharjah
-Real estate,Dubai,1739,1718,1034,1178,413,https://caravanleads.com/real-estate-agencies-in-dubai
-Real estate,Abu Dhabi,577,572,238,340,172,https://caravanleads.com/real-estate-agencies-in-abu-dhabi
-Freight,Dubai,2392,2361,1097,1053,567,https://caravanleads.com/freight-forwarders-customs-brokers-in-dubai
-Freight,Abu Dhabi,410,409,125,168,107,https://caravanleads.com/freight-forwarders-customs-brokers-in-abu-dhabi
-Freight,Sharjah,171,170,52,55,40,https://caravanleads.com/freight-forwarders-customs-brokers-in-sharjah
-Restaurants & cafes,Dubai,3376,3353,798,1458,935,https://caravanleads.com/restaurants-cafes-in-dubai
+Real estate,Dubai,1739,1718,1034,1178,414,https://caravanleads.com/real-estate-agencies-in-dubai
+Real estate,Abu Dhabi,577,572,238,340,173,https://caravanleads.com/real-estate-agencies-in-abu-dhabi
+Freight,Dubai,2392,2361,1097,1054,568,https://caravanleads.com/freight-forwarders-customs-brokers-in-dubai
+Freight,Abu Dhabi,410,409,125,169,108,https://caravanleads.com/freight-forwarders-customs-brokers-in-abu-dhabi
+Freight,Sharjah,171,170,52,56,41,https://caravanleads.com/freight-forwarders-customs-brokers-in-sharjah
+Restaurants & cafes,Dubai,3376,3353,797,1458,935,https://caravanleads.com/restaurants-cafes-in-dubai
 Restaurants & cafes,Abu Dhabi,561,556,130,207,127,https://caravanleads.com/restaurants-cafes-in-abu-dhabi
 Restaurants & cafes,Ajman,345,342,59,162,113,https://caravanleads.com/restaurants-cafes-in-ajman
 Restaurants & cafes,Sharjah,311,309,19,107,92,https://caravanleads.com/restaurants-cafes-in-sharjah
 Restaurants & cafes,Ras Al Khaimah,299,292,36,122,88,https://caravanleads.com/restaurants-cafes-in-ras-al-khaimah
 Auto repair & tyres,Ajman,2901,2894,302,1343,1101,https://caravanleads.com/auto-repair-tyres-in-ajman
-Auto repair & tyres,Dubai,2377,2364,637,1324,786,https://caravanleads.com/auto-repair-tyres-in-dubai
+Auto repair & tyres,Dubai,2377,2364,638,1324,786,https://caravanleads.com/auto-repair-tyres-in-dubai
 Auto repair & tyres,Abu Dhabi,654,651,135,327,237,https://caravanleads.com/auto-repair-tyres-in-abu-dhabi
 Auto repair & tyres,Al Ain,628,626,18,228,217,https://caravanleads.com/auto-repair-tyres-in-al-ain
 Auto repair & tyres,Sharjah City,519,517,24,207,186,https://caravanleads.com/auto-repair-tyres-in-sharjah-city
 Auto repair & tyres,Ras Al Khaimah,510,508,30,155,133,https://caravanleads.com/auto-repair-tyres-in-ras-al-khaimah
 Auto repair & tyres,Sharjah,392,391,27,145,134,https://caravanleads.com/auto-repair-tyres-in-sharjah
-Auto repair & tyres,Fujairah,49,48,2,14,13,
-Auto repair & tyres,Umm Al Quwain,47,46,2,22,22,
-Medical equipment,Dubai,1129,1124,695,678,213,https://caravanleads.com/medical-equipment-clinics-in-dubai
-Medical equipment,Abu Dhabi,562,559,271,239,72,https://caravanleads.com/medical-equipment-clinics-in-abu-dhabi
-Medical equipment,Sharjah,145,143,69,78,31,https://caravanleads.com/medical-equipment-clinics-in-sharjah
-Building contractors,Dubai,5346,5294,2230,2199,1112,https://caravanleads.com/building-contractors-in-dubai
-Building contractors,Ajman,4176,4145,1259,1511,951,https://caravanleads.com/building-contractors-in-ajman
-Building contractors,Abu Dhabi,1380,1371,595,456,272,https://caravanleads.com/building-contractors-in-abu-dhabi
-Building contractors,Ras Al Khaimah,436,433,83,132,96,https://caravanleads.com/building-contractors-in-ras-al-khaimah
-Building contractors,Sharjah,351,349,48,113,93,https://caravanleads.com/building-contractors-in-sharjah
+Auto repair & tyres,Fujairah,49,48,2,14,13,https://caravanleads.com/auto-repair-tyres-in-fujairah
+Auto repair & tyres,Umm Al Quwain,47,46,2,22,22,https://caravanleads.com/auto-repair-tyres-in-umm-al-quwain
 Factories,Ajman,3394,3366,1662,1602,942,https://caravanleads.com/factories-manufacturers-in-ajman
-Factories,Dubai,2546,2522,1416,999,462,https://caravanleads.com/factories-manufacturers-in-dubai
+Factories,Dubai,2546,2522,1415,999,462,https://caravanleads.com/factories-manufacturers-in-dubai
 Factories,Abu Dhabi,656,651,315,204,106,https://caravanleads.com/factories-manufacturers-in-abu-dhabi
 Factories,Ras Al Khaimah,226,225,113,82,44,https://caravanleads.com/factories-manufacturers-in-ras-al-khaimah
 Factories,Sharjah,214,214,50,65,47,https://caravanleads.com/factories-manufacturers-in-sharjah
+Medical equipment,Dubai,1129,1124,695,678,213,https://caravanleads.com/medical-equipment-clinics-in-dubai
+Medical equipment,Abu Dhabi,562,559,271,239,72,https://caravanleads.com/medical-equipment-clinics-in-abu-dhabi
+Medical equipment,Sharjah,145,143,69,78,31,https://caravanleads.com/medical-equipment-clinics-in-sharjah
+Building contractors,Dubai,5346,5294,2230,2201,1114,https://caravanleads.com/building-contractors-in-dubai
+Building contractors,Ajman,4176,4145,1259,1514,952,https://caravanleads.com/building-contractors-in-ajman
+Building contractors,Abu Dhabi,1380,1371,595,469,281,https://caravanleads.com/building-contractors-in-abu-dhabi
+Building contractors,Ras Al Khaimah,436,433,83,132,96,https://caravanleads.com/building-contractors-in-ras-al-khaimah
+Building contractors,Sharjah,351,349,48,113,93,https://caravanleads.com/building-contractors-in-sharjah
+Fashion & apparel,Dubai,1170,1152,362,301,45,https://caravanleads.com/fashion-apparel-in-dubai
+Fashion & apparel,Abu Dhabi,685,676,116,86,1,https://caravanleads.com/fashion-apparel-in-abu-dhabi
+Fashion & apparel,Ajman,607,604,93,68,1,https://caravanleads.com/fashion-apparel-in-ajman
+Fashion & apparel,Ras Al Khaimah,279,278,8,7,1,https://caravanleads.com/fashion-apparel-in-ras-al-khaimah
+Fashion & apparel,Sharjah,234,228,10,8,0,https://caravanleads.com/fashion-apparel-in-sharjah
 Advertising agencies,Dubai,5673,5544,2710,1675,22,https://caravanleads.com/advertising-agencies-in-dubai
 Advertising agencies,Ajman,1664,1631,669,467,7,https://caravanleads.com/advertising-agencies-in-ajman
 Advertising agencies,Abu Dhabi,955,939,410,273,9,https://caravanleads.com/advertising-agencies-in-abu-dhabi
@@ -72,14 +77,16 @@ Advertising agencies,Sharjah,98,95,25,18,1,https://caravanleads.com/advertising-
 Building materials,Dubai,1067,1064,626,487,187,https://caravanleads.com/building-materials-in-dubai
 Building materials,Abu Dhabi,347,347,132,137,83,https://caravanleads.com/building-materials-in-abu-dhabi
 Building materials,Sharjah,99,99,18,46,38,https://caravanleads.com/building-materials-in-sharjah
-Fashion & apparel,Dubai,389,382,146,132,46,https://caravanleads.com/fashion-apparel-in-dubai
-Fashion & apparel,Ajman,235,234,39,29,1,https://caravanleads.com/fashion-apparel-in-ajman
-Fashion & apparel,Abu Dhabi,111,109,31,24,0,https://caravanleads.com/fashion-apparel-in-abu-dhabi
+Textiles & uniforms,Dubai,1474,1465,339,258,0,https://caravanleads.com/textiles-uniforms-in-dubai
+Textiles & uniforms,Sharjah,582,576,109,68,0,https://caravanleads.com/textiles-uniforms-in-sharjah
+Textiles & uniforms,Abu Dhabi,458,453,79,67,0,https://caravanleads.com/textiles-uniforms-in-abu-dhabi
+Textiles & uniforms,Ajman,133,132,28,16,0,https://caravanleads.com/textiles-uniforms-in-ajman
+Textiles & uniforms,Ras Al Khaimah,87,86,6,3,0,https://caravanleads.com/textiles-uniforms-in-ras-al-khaimah
 Travel agencies,Dubai,3750,3681,1429,2148,1102,https://caravanleads.com/travel-agencies-in-dubai
 Travel agencies,Ajman,2397,2364,643,598,103,https://caravanleads.com/travel-agencies-in-ajman
 Travel agencies,Abu Dhabi,668,659,184,250,127,https://caravanleads.com/travel-agencies-in-abu-dhabi
 Travel agencies,Ras Al Khaimah,166,162,33,59,36,https://caravanleads.com/travel-agencies-in-ras-al-khaimah
-Travel agencies,Sharjah,78,78,12,31,21,
+Travel agencies,Sharjah,78,78,12,31,21,https://caravanleads.com/travel-agencies-in-sharjah
 Warehouses & 3PL,Dubai,1484,1457,673,697,328,https://caravanleads.com/warehouses-3pl-in-dubai
 Warehouses & 3PL,Ajman,627,613,266,278,149,https://caravanleads.com/warehouses-3pl-in-ajman
 Warehouses & 3PL,Sharjah,408,403,86,195,138,https://caravanleads.com/warehouses-3pl-in-sharjah
@@ -94,21 +101,17 @@ Car wash & detailing,Dubai,948,938,282,585,374,https://caravanleads.com/car-wash
 Car wash & detailing,Abu Dhabi,556,554,75,295,244,https://caravanleads.com/car-wash-detailing-in-abu-dhabi
 Car wash & detailing,Ras Al Khaimah,135,131,5,50,47,https://caravanleads.com/car-wash-detailing-in-ras-al-khaimah
 Car wash & detailing,Sharjah,116,116,6,46,42,https://caravanleads.com/car-wash-detailing-in-sharjah
-Car wash & detailing,Ajman,56,56,4,17,16,
-Textiles & uniforms,Dubai,922,916,252,175,0,https://caravanleads.com/textiles-uniforms-in-dubai
-Textiles & uniforms,Abu Dhabi,412,408,72,60,0,https://caravanleads.com/textiles-uniforms-in-abu-dhabi
-Textiles & uniforms,Sharjah,271,267,73,47,0,https://caravanleads.com/textiles-uniforms-in-sharjah
-Textiles & uniforms,Ras Al Khaimah,73,72,4,2,0,
-Textiles & uniforms,Ajman,44,43,11,7,0,
-Interior design & decor,Dubai,3077,3024,1273,1740,996,https://caravanleads.com/interior-design-decor-in-dubai
-Interior design & decor,Abu Dhabi,827,818,233,427,292,https://caravanleads.com/interior-design-decor-in-abu-dhabi
-Interior design & decor,Ras Al Khaimah,198,198,23,102,81,https://caravanleads.com/interior-design-decor-in-ras-al-khaimah
-Interior design & decor,Sharjah,141,140,46,90,58,https://caravanleads.com/interior-design-decor-in-sharjah
-Supermarkets & groceries,Sharjah,553,553,22,66,50,https://caravanleads.com/supermarkets-groceries-in-sharjah
-Supermarkets & groceries,Dubai,346,345,33,51,35,https://caravanleads.com/supermarkets-groceries-in-dubai
-Supermarkets & groceries,Ajman,226,226,7,16,13,https://caravanleads.com/supermarkets-groceries-in-ajman
-Supermarkets & groceries,Abu Dhabi,214,213,18,37,25,https://caravanleads.com/supermarkets-groceries-in-abu-dhabi
-Supermarkets & groceries,Ras Al Khaimah,213,212,4,26,24,https://caravanleads.com/supermarkets-groceries-in-ras-al-khaimah
+Car wash & detailing,Ajman,56,56,4,17,16,https://caravanleads.com/car-wash-detailing-in-ajman
+Interior design & decor,Dubai,3354,3298,1404,1879,1091,https://caravanleads.com/interior-design-decor-in-dubai
+Interior design & decor,Abu Dhabi,931,922,262,483,332,https://caravanleads.com/interior-design-decor-in-abu-dhabi
+Interior design & decor,Ras Al Khaimah,215,215,28,114,86,https://caravanleads.com/interior-design-decor-in-ras-al-khaimah
+Interior design & decor,Sharjah,180,179,64,121,79,https://caravanleads.com/interior-design-decor-in-sharjah
+Interior design & decor,Ajman,58,58,19,37,26,https://caravanleads.com/interior-design-decor-in-ajman
+Supermarkets & groceries,Sharjah,553,553,22,136,120,https://caravanleads.com/supermarkets-groceries-in-sharjah
+Supermarkets & groceries,Dubai,346,345,33,102,86,https://caravanleads.com/supermarkets-groceries-in-dubai
+Supermarkets & groceries,Ajman,226,226,7,53,50,https://caravanleads.com/supermarkets-groceries-in-ajman
+Supermarkets & groceries,Abu Dhabi,214,213,18,60,48,https://caravanleads.com/supermarkets-groceries-in-abu-dhabi
+Supermarkets & groceries,Ras Al Khaimah,213,212,4,38,36,https://caravanleads.com/supermarkets-groceries-in-ras-al-khaimah
 Beauty salons & spas,Dubai,831,818,269,546,198,https://caravanleads.com/beauty-salons-spas-in-dubai
 Beauty salons & spas,Sharjah,745,742,81,419,319,https://caravanleads.com/beauty-salons-spas-in-sharjah
 Beauty salons & spas,Ajman,551,546,51,216,158,https://caravanleads.com/beauty-salons-spas-in-ajman
@@ -118,30 +121,30 @@ Metal fabrication,Dubai,935,931,493,406,209,https://caravanleads.com/metal-fabri
 Metal fabrication,Ajman,922,915,391,436,296,https://caravanleads.com/metal-fabrication-glass-in-ajman
 Metal fabrication,Abu Dhabi,342,340,97,164,130,https://caravanleads.com/metal-fabrication-glass-in-abu-dhabi
 Metal fabrication,Ras Al Khaimah,154,153,24,44,36,https://caravanleads.com/metal-fabrication-glass-in-ras-al-khaimah
-Metal fabrication,Sharjah,65,65,14,27,20,
+Metal fabrication,Sharjah,65,65,14,27,20,https://caravanleads.com/metal-fabrication-glass-in-sharjah
 Packaging & printing,Dubai,676,669,358,379,194,https://caravanleads.com/packaging-printing-in-dubai
 Packaging & printing,Sharjah,347,344,171,180,90,https://caravanleads.com/packaging-printing-in-sharjah
-Packaging & printing,Ajman,283,279,118,141,73,https://caravanleads.com/packaging-printing-in-ajman
+Packaging & printing,Ajman,283,279,118,148,80,https://caravanleads.com/packaging-printing-in-ajman
 Packaging & printing,Abu Dhabi,241,237,117,132,67,https://caravanleads.com/packaging-printing-in-abu-dhabi
-Packaging & printing,Ras Al Khaimah,51,51,18,23,12,
+Packaging & printing,Ras Al Khaimah,51,51,18,23,12,https://caravanleads.com/packaging-printing-in-ras-al-khaimah
 Perfume & oud,Ajman,956,944,221,263,109,https://caravanleads.com/perfume-oud-in-ajman
-Perfume & oud,Dubai,720,713,256,423,252,https://caravanleads.com/perfume-oud-in-dubai
+Perfume & oud,Dubai,720,713,256,423,253,https://caravanleads.com/perfume-oud-in-dubai
 Perfume & oud,Abu Dhabi,496,486,100,182,107,https://caravanleads.com/perfume-oud-in-abu-dhabi
 Perfume & oud,Ras Al Khaimah,128,126,15,54,45,https://caravanleads.com/perfume-oud-in-ras-al-khaimah
 Perfume & oud,Sharjah,80,80,11,40,32,https://caravanleads.com/perfume-oud-in-sharjah
-Computers & IT hardware,Dubai,227,227,132,147,57,https://caravanleads.com/computers-it-hardware-in-dubai
-Computers & IT hardware,Ajman,182,179,61,108,74,https://caravanleads.com/computers-it-hardware-in-ajman
-Computers & IT hardware,Abu Dhabi,55,54,29,28,14,
-IT companies,Dubai,3004,2849,1748,1527,614,https://caravanleads.com/it-companies-in-dubai
-IT companies,Abu Dhabi,540,514,318,229,88,https://caravanleads.com/it-companies-in-abu-dhabi
+Computers & IT hardware,Dubai,300,298,133,176,79,https://caravanleads.com/computers-it-hardware-in-dubai
+Computers & IT hardware,Ajman,217,214,74,131,83,https://caravanleads.com/computers-it-hardware-in-ajman
+Computers & IT hardware,Abu Dhabi,65,64,34,40,25,https://caravanleads.com/computers-it-hardware-in-abu-dhabi
+IT companies,Dubai,3004,2849,1748,1613,709,https://caravanleads.com/it-companies-in-dubai
+IT companies,Abu Dhabi,540,514,318,267,132,https://caravanleads.com/it-companies-in-abu-dhabi
 IT companies,Ajman,222,219,148,142,67,https://caravanleads.com/it-companies-in-ajman
 IT companies,Ras Al Khaimah,162,145,87,92,58,https://caravanleads.com/it-companies-in-ras-al-khaimah
 IT companies,Sharjah,144,142,98,105,45,https://caravanleads.com/it-companies-in-sharjah
 Hotels & apartments,Dubai,437,430,179,138,49,https://caravanleads.com/hotels-apartments-in-dubai
 Hotels & apartments,Ajman,363,357,138,97,48,https://caravanleads.com/hotels-apartments-in-ajman
 Hotels & apartments,Abu Dhabi,104,102,36,38,20,https://caravanleads.com/hotels-apartments-in-abu-dhabi
-Hotels & apartments,Ras Al Khaimah,67,65,19,21,14,
-Hotels & apartments,Sharjah,48,46,17,25,17,
+Hotels & apartments,Ras Al Khaimah,67,65,19,21,14,https://caravanleads.com/hotels-apartments-in-ras-al-khaimah
+Hotels & apartments,Sharjah,48,46,17,25,17,https://caravanleads.com/hotels-apartments-in-sharjah
 Fitness & sports clubs,Dubai,1388,1366,575,958,520,https://caravanleads.com/fitness-sports-clubs-in-dubai
 Fitness & sports clubs,Abu Dhabi,620,613,164,356,231,https://caravanleads.com/fitness-sports-clubs-in-abu-dhabi
 Fitness & sports clubs,Ajman,492,487,109,301,227,https://caravanleads.com/fitness-sports-clubs-in-ajman
@@ -157,13 +160,13 @@ Company setup & PRO,Abu Dhabi,783,777,262,446,267,https://caravanleads.com/compa
 Company setup & PRO,Ajman,631,626,181,355,221,https://caravanleads.com/company-setup-pro-in-ajman
 Company setup & PRO,Ras Al Khaimah,302,299,72,158,110,https://caravanleads.com/company-setup-pro-in-ras-al-khaimah
 Company setup & PRO,Sharjah,150,147,23,62,47,https://caravanleads.com/company-setup-pro-in-sharjah
-Telecom,Dubai,200,199,119,76,26,https://caravanleads.com/telecom-in-dubai
-Telecom,Abu Dhabi,61,60,43,16,1,
+Telecom,Dubai,235,234,135,101,44,https://caravanleads.com/telecom-in-dubai
+Telecom,Abu Dhabi,62,61,44,25,11,https://caravanleads.com/telecom-in-abu-dhabi
 Laundry & dry cleaning,Dubai,1029,1025,231,514,319,https://caravanleads.com/laundry-dry-cleaning-in-dubai
 Laundry & dry cleaning,Abu Dhabi,603,601,90,292,233,https://caravanleads.com/laundry-dry-cleaning-in-abu-dhabi
 Laundry & dry cleaning,Ras Al Khaimah,225,224,11,78,69,https://caravanleads.com/laundry-dry-cleaning-in-ras-al-khaimah
 Laundry & dry cleaning,Sharjah,161,161,5,64,62,https://caravanleads.com/laundry-dry-cleaning-in-sharjah
-Laundry & dry cleaning,Ajman,56,56,2,17,16,
+Laundry & dry cleaning,Ajman,56,56,2,17,16,https://caravanleads.com/laundry-dry-cleaning-in-ajman
 Car dealers,Dubai,1345,1336,453,764,414,https://caravanleads.com/car-dealers-in-dubai
 Car dealers,Ajman,529,526,39,233,208,https://caravanleads.com/car-dealers-in-ajman
 Car dealers,Sharjah,473,468,80,245,193,https://caravanleads.com/car-dealers-in-sharjah
@@ -173,10 +176,15 @@ Car dealers,Ras Al Khaimah,98,97,8,40,35,https://caravanleads.com/car-dealers-in
 Electrical,Ajman,251,250,108,141,78,https://caravanleads.com/electrical-lighting-wholesale-in-ajman
 Electrical,Dubai,240,240,137,129,54,https://caravanleads.com/electrical-lighting-wholesale-in-dubai
 Electrical,Abu Dhabi,207,206,84,97,58,https://caravanleads.com/electrical-lighting-wholesale-in-abu-dhabi
-Electrical,Ras Al Khaimah,76,76,22,29,17,
+Electrical,Ras Al Khaimah,76,76,22,29,17,https://caravanleads.com/electrical-lighting-wholesale-in-ras-al-khaimah
 Food & FMCG,Dubai,996,981,459,409,230,https://caravanleads.com/food-fmcg-in-dubai
 Food & FMCG,Sharjah,107,104,34,44,30,https://caravanleads.com/food-fmcg-in-sharjah
 Food & FMCG,Abu Dhabi,84,84,25,35,23,https://caravanleads.com/food-fmcg-in-abu-dhabi
+Joinery & kitchens,Dubai,396,393,187,202,94,https://caravanleads.com/joinery-kitchens-in-dubai
+Joinery & kitchens,Sharjah,340,339,99,197,150,https://caravanleads.com/joinery-kitchens-in-sharjah
+Joinery & kitchens,Abu Dhabi,239,239,60,123,95,https://caravanleads.com/joinery-kitchens-in-abu-dhabi
+Joinery & kitchens,Ajman,103,102,36,60,40,https://caravanleads.com/joinery-kitchens-in-ajman
+Joinery & kitchens,Ras Al Khaimah,88,88,13,44,39,https://caravanleads.com/joinery-kitchens-in-ras-al-khaimah
 Engineering consultants,Dubai,1278,1261,726,386,102,https://caravanleads.com/engineering-consultants-in-dubai
 Engineering consultants,Abu Dhabi,619,612,278,162,66,https://caravanleads.com/engineering-consultants-in-abu-dhabi
 Engineering consultants,Ajman,402,398,162,122,58,https://caravanleads.com/engineering-consultants-in-ajman
@@ -185,34 +193,33 @@ Engineering consultants,Sharjah,94,93,23,26,18,https://caravanleads.com/engineer
 Events & exhibitions,Dubai,2340,2299,1090,635,0,https://caravanleads.com/events-exhibitions-in-dubai
 Events & exhibitions,Ajman,453,447,196,141,0,https://caravanleads.com/events-exhibitions-in-ajman
 Events & exhibitions,Abu Dhabi,366,362,162,93,0,https://caravanleads.com/events-exhibitions-in-abu-dhabi
-Events & exhibitions,Ras Al Khaimah,55,55,16,11,0,
-Joinery & kitchens,Dubai,364,362,170,186,88,https://caravanleads.com/joinery-kitchens-in-dubai
-Joinery & kitchens,Sharjah,287,286,89,169,127,https://caravanleads.com/joinery-kitchens-in-sharjah
-Joinery & kitchens,Abu Dhabi,221,221,54,115,91,https://caravanleads.com/joinery-kitchens-in-abu-dhabi
-Joinery & kitchens,Ajman,95,94,32,54,39,https://caravanleads.com/joinery-kitchens-in-ajman
-Joinery & kitchens,Ras Al Khaimah,72,72,13,35,31,
+Events & exhibitions,Ras Al Khaimah,55,55,16,11,0,https://caravanleads.com/events-exhibitions-in-ras-al-khaimah
 Facility management,Dubai,2079,2063,924,1192,527,https://caravanleads.com/facility-management-cleaning-in-dubai
 Facility management,Abu Dhabi,576,575,255,316,149,https://caravanleads.com/facility-management-cleaning-in-abu-dhabi
 Facility management,Ajman,436,434,143,252,134,https://caravanleads.com/facility-management-cleaning-in-ajman
 Facility management,Ras Al Khaimah,96,96,25,54,30,https://caravanleads.com/facility-management-cleaning-in-ras-al-khaimah
-Facility management,Sharjah,50,50,11,24,19,
+Facility management,Sharjah,50,50,11,24,19,https://caravanleads.com/facility-management-cleaning-in-sharjah
 Footwear & leather goods,Dubai,264,263,88,135,84,https://caravanleads.com/footwear-leather-goods-in-dubai
 Footwear & leather goods,Sharjah,87,87,37,53,35,https://caravanleads.com/footwear-leather-goods-in-sharjah
-Footwear & leather goods,Abu Dhabi,63,62,19,30,19,
-Footwear & leather goods,Ajman,61,60,20,27,17,
-Bakeries & sweets,Dubai,317,314,94,154,81,https://caravanleads.com/bakeries-sweets-in-dubai
-Bakeries & sweets,Abu Dhabi,313,311,54,153,121,https://caravanleads.com/bakeries-sweets-in-abu-dhabi
-Bakeries & sweets,Ajman,226,224,36,118,92,https://caravanleads.com/bakeries-sweets-in-ajman
+Footwear & leather goods,Abu Dhabi,63,62,19,30,19,https://caravanleads.com/footwear-leather-goods-in-abu-dhabi
+Footwear & leather goods,Ajman,61,60,20,27,17,https://caravanleads.com/footwear-leather-goods-in-ajman
+Bakeries & sweets,Dubai,317,314,94,167,92,https://caravanleads.com/bakeries-sweets-in-dubai
+Bakeries & sweets,Abu Dhabi,313,311,54,157,124,https://caravanleads.com/bakeries-sweets-in-abu-dhabi
+Bakeries & sweets,Ajman,226,224,36,119,93,https://caravanleads.com/bakeries-sweets-in-ajman
 Bakeries & sweets,Ras Al Khaimah,164,163,10,60,56,https://caravanleads.com/bakeries-sweets-in-ras-al-khaimah
 Bakeries & sweets,Sharjah,127,127,5,58,53,https://caravanleads.com/bakeries-sweets-in-sharjah
 Water treatment,Ajman,322,322,153,171,90,https://caravanleads.com/water-treatment-in-ajman
 Water treatment,Dubai,304,302,179,183,77,https://caravanleads.com/water-treatment-in-dubai
 Water treatment,Abu Dhabi,128,127,53,62,38,https://caravanleads.com/water-treatment-in-abu-dhabi
-Water treatment,Ras Al Khaimah,41,41,13,13,9,
+Water treatment,Ras Al Khaimah,41,41,13,13,9,https://caravanleads.com/water-treatment-in-ras-al-khaimah
 Electronics & appliances,Dubai,379,376,191,193,76,https://caravanleads.com/electronics-appliances-in-dubai
 Electronics & appliances,Abu Dhabi,100,100,51,45,19,https://caravanleads.com/electronics-appliances-in-abu-dhabi
+Fruit,Dubai,417,411,134,171,112,https://caravanleads.com/fruit-vegetable-wholesale-in-dubai
+Fruit,Abu Dhabi,170,167,28,59,48,https://caravanleads.com/fruit-vegetable-wholesale-in-abu-dhabi
+Fruit,Ajman,106,106,26,47,35,https://caravanleads.com/fruit-vegetable-wholesale-in-ajman
+Fruit,Ras Al Khaimah,85,84,8,19,17,https://caravanleads.com/fruit-vegetable-wholesale-in-ras-al-khaimah
 Jewellery & watches,Dubai,491,487,193,240,70,https://caravanleads.com/jewellery-watches-in-dubai
-Jewellery & watches,Abu Dhabi,267,267,49,88,49,https://caravanleads.com/jewellery-watches-in-abu-dhabi
+Jewellery & watches,Abu Dhabi,267,267,49,88,50,https://caravanleads.com/jewellery-watches-in-abu-dhabi
 Jewellery & watches,Ajman,230,227,46,79,39,https://caravanleads.com/jewellery-watches-in-ajman
 Jewellery & watches,Sharjah,130,130,16,84,68,https://caravanleads.com/jewellery-watches-in-sharjah
 Jewellery & watches,Ras Al Khaimah,118,117,10,44,37,https://caravanleads.com/jewellery-watches-in-ras-al-khaimah
@@ -220,21 +227,21 @@ Corporate gifts,Dubai,479,474,247,343,164,https://caravanleads.com/corporate-gif
 Corporate gifts,Sharjah,316,313,96,224,147,https://caravanleads.com/corporate-gifts-flowers-in-sharjah
 Corporate gifts,Abu Dhabi,299,297,85,180,117,https://caravanleads.com/corporate-gifts-flowers-in-abu-dhabi
 Corporate gifts,Ras Al Khaimah,157,155,14,83,75,https://caravanleads.com/corporate-gifts-flowers-in-ras-al-khaimah
-Corporate gifts,Ajman,76,75,23,52,32,
-Plastics & polymers,Dubai,164,163,82,32,0,https://caravanleads.com/plastics-polymers-in-dubai
+Corporate gifts,Ajman,76,75,23,52,32,https://caravanleads.com/corporate-gifts-flowers-in-ajman
+Plastics & polymers,Dubai,178,177,98,63,26,https://caravanleads.com/plastics-polymers-in-dubai
 Auto electrics & audio,Dubai,663,661,233,398,206,https://caravanleads.com/auto-electrics-audio-in-dubai
 Auto electrics & audio,Abu Dhabi,292,292,58,149,110,https://caravanleads.com/auto-electrics-audio-in-abu-dhabi
 Auto electrics & audio,Ajman,272,271,78,149,93,https://caravanleads.com/auto-electrics-audio-in-ajman
 Auto electrics & audio,Sharjah,150,150,25,81,58,https://caravanleads.com/auto-electrics-audio-in-sharjah
 Auto electrics & audio,Ras Al Khaimah,107,107,3,43,40,https://caravanleads.com/auto-electrics-audio-in-ras-al-khaimah
-Auto electrics & audio,Al Ain,52,52,2,20,20,
+Auto electrics & audio,Al Ain,52,52,2,20,20,https://caravanleads.com/auto-electrics-audio-in-al-ain
 Training centres,Dubai,819,810,474,535,216,https://caravanleads.com/training-centres-in-dubai
 Training centres,Abu Dhabi,442,437,214,248,121,https://caravanleads.com/training-centres-in-abu-dhabi
-Training centres,Ras Al Khaimah,69,68,21,32,21,
-Recruitment & staffing,Dubai,719,702,406,356,155,https://caravanleads.com/recruitment-staffing-in-dubai
-Recruitment & staffing,Abu Dhabi,362,354,186,148,76,https://caravanleads.com/recruitment-staffing-in-abu-dhabi
-Recruitment & staffing,Ajman,309,308,133,153,70,https://caravanleads.com/recruitment-staffing-in-ajman
-Recruitment & staffing,Ras Al Khaimah,75,75,41,46,24,
+Training centres,Ras Al Khaimah,69,68,21,32,21,https://caravanleads.com/training-centres-in-ras-al-khaimah
+Recruitment & staffing,Dubai,719,702,406,357,156,https://caravanleads.com/recruitment-staffing-in-dubai
+Recruitment & staffing,Abu Dhabi,362,354,186,149,77,https://caravanleads.com/recruitment-staffing-in-abu-dhabi
+Recruitment & staffing,Ajman,309,308,133,159,76,https://caravanleads.com/recruitment-staffing-in-ajman
+Recruitment & staffing,Ras Al Khaimah,75,75,41,46,24,https://caravanleads.com/recruitment-staffing-in-ras-al-khaimah
 Stationery,Ajman,373,369,129,190,122,https://caravanleads.com/stationery-office-equipment-in-ajman
 Stationery,Dubai,363,361,178,178,103,https://caravanleads.com/stationery-office-equipment-in-dubai
 Stationery,Abu Dhabi,194,194,65,89,64,https://caravanleads.com/stationery-office-equipment-in-abu-dhabi
@@ -243,15 +250,15 @@ Coffee,Ajman,290,284,85,151,92,https://caravanleads.com/coffee-in-ajman
 Coffee,Abu Dhabi,240,240,57,131,100,https://caravanleads.com/coffee-in-abu-dhabi
 Coffee,Ras Al Khaimah,124,118,19,47,35,https://caravanleads.com/coffee-in-ras-al-khaimah
 Coffee,Sharjah,103,99,7,34,31,https://caravanleads.com/coffee-in-sharjah
-Lubricants,Dubai,241,241,134,145,65,https://caravanleads.com/lubricants-in-dubai
+Lubricants,Dubai,241,241,136,147,66,https://caravanleads.com/lubricants-in-dubai
 Lubricants,Ajman,138,136,70,72,37,https://caravanleads.com/lubricants-in-ajman
-Lubricants,Sharjah City,45,45,17,26,11,
-Beverages,Dubai,47,46,26,10,0,
+Lubricants,Sharjah City,45,45,17,26,11,https://caravanleads.com/lubricants-in-sharjah-city
+Beverages,Dubai,82,80,32,29,16,https://caravanleads.com/beverages-in-dubai
 Opticians,Ajman,245,243,40,125,102,https://caravanleads.com/opticians-in-ajman
 Opticians,Dubai,227,227,58,108,73,https://caravanleads.com/opticians-in-dubai
 Opticians,Abu Dhabi,141,141,27,57,42,https://caravanleads.com/opticians-in-abu-dhabi
-Opticians,Ras Al Khaimah,72,72,9,32,25,
-Opticians,Sharjah,52,52,3,20,19,
+Opticians,Ras Al Khaimah,72,72,9,32,26,https://caravanleads.com/opticians-in-ras-al-khaimah
+Opticians,Sharjah,52,52,3,20,19,https://caravanleads.com/opticians-in-sharjah
 Cosmetics,Dubai,195,191,88,111,55,https://caravanleads.com/cosmetics-in-dubai
 Generators & UPS,Dubai,210,210,121,102,46,https://caravanleads.com/generators-ups-in-dubai
 Generators & UPS,Ajman,198,196,111,109,60,https://caravanleads.com/generators-ups-in-ajman
@@ -259,11 +266,11 @@ Generators & UPS,Abu Dhabi,120,119,57,64,35,https://caravanleads.com/generators-
 Machine shops & CNC,Ajman,326,325,88,158,126,https://caravanleads.com/machine-shops-cnc-in-ajman
 Machine shops & CNC,Dubai,260,260,113,124,84,https://caravanleads.com/machine-shops-cnc-in-dubai
 Machine shops & CNC,Abu Dhabi,253,253,66,109,90,https://caravanleads.com/machine-shops-cnc-in-abu-dhabi
-Machine shops & CNC,Ras Al Khaimah,60,59,15,22,14,
+Machine shops & CNC,Ras Al Khaimah,60,59,15,22,14,https://caravanleads.com/machine-shops-cnc-in-ras-al-khaimah
 Scrap metal & recycling,Dubai,310,308,126,152,93,https://caravanleads.com/scrap-metal-recycling-in-dubai
 Scrap metal & recycling,Ajman,245,244,54,97,71,https://caravanleads.com/scrap-metal-recycling-in-ajman
 Scrap metal & recycling,Abu Dhabi,148,147,45,70,39,https://caravanleads.com/scrap-metal-recycling-in-abu-dhabi
-Scrap metal & recycling,Ras Al Khaimah,42,41,6,15,13,
+Scrap metal & recycling,Ras Al Khaimah,42,41,6,15,13,https://caravanleads.com/scrap-metal-recycling-in-ras-al-khaimah
 UAE trading companies,Dubai,1753,1724,655,673,397,https://caravanleads.com/uae-trading-companies-in-dubai
 UAE trading companies,Abu Dhabi,470,468,161,170,103,https://caravanleads.com/uae-trading-companies-in-abu-dhabi
 UAE trading companies,Ajman,395,388,184,192,105,https://caravanleads.com/uae-trading-companies-in-ajman
@@ -273,50 +280,50 @@ Pet shops & vets,Dubai,381,377,206,289,133,https://caravanleads.com/pet-shops-ve
 Pet shops & vets,Ajman,264,262,77,158,108,https://caravanleads.com/pet-shops-vets-in-ajman
 Pet shops & vets,Abu Dhabi,259,258,84,167,106,https://caravanleads.com/pet-shops-vets-in-abu-dhabi
 Pet shops & vets,Sharjah,126,124,35,85,58,https://caravanleads.com/pet-shops-vets-in-sharjah
-Pet shops & vets,Ras Al Khaimah,77,77,10,45,36,
+Pet shops & vets,Ras Al Khaimah,77,77,10,45,36,https://caravanleads.com/pet-shops-vets-in-ras-al-khaimah
 Real estate developers,Dubai,502,495,287,302,94,https://caravanleads.com/real-estate-developers-in-dubai
 Real estate developers,Abu Dhabi,196,195,85,90,40,https://caravanleads.com/real-estate-developers-in-abu-dhabi
 Sporting goods,Dubai,183,182,89,102,49,https://caravanleads.com/sporting-goods-in-dubai
 Sporting goods,Abu Dhabi,99,99,32,46,27,https://caravanleads.com/sporting-goods-in-abu-dhabi
 Sporting goods,Sharjah,83,83,31,52,32,https://caravanleads.com/sporting-goods-in-sharjah
-Sporting goods,Ajman,63,62,17,32,25,
+Sporting goods,Ajman,63,62,17,32,25,https://caravanleads.com/sporting-goods-in-ajman
 Car accessories,Dubai,233,233,52,137,90,https://caravanleads.com/car-accessories-batteries-in-dubai
 Car accessories,Abu Dhabi,109,109,15,45,34,https://caravanleads.com/car-accessories-batteries-in-abu-dhabi
 Car accessories,Ras Al Khaimah,100,100,4,48,44,https://caravanleads.com/car-accessories-batteries-in-ras-al-khaimah
 Car accessories,Al Ain,86,85,5,36,34,https://caravanleads.com/car-accessories-batteries-in-al-ain
-Car accessories,Ajman,79,79,4,50,45,
-Car accessories,Sharjah,76,76,7,45,39,
-Car accessories,Fujairah,54,54,1,21,20,
-Car accessories,Umm Al Quwain,46,45,2,22,21,
+Car accessories,Ajman,79,79,4,50,45,https://caravanleads.com/car-accessories-batteries-in-ajman
+Car accessories,Sharjah,76,76,7,45,39,https://caravanleads.com/car-accessories-batteries-in-sharjah
+Car accessories,Fujairah,54,54,1,21,20,https://caravanleads.com/car-accessories-batteries-in-fujairah
+Car accessories,Umm Al Quwain,46,45,2,22,21,https://caravanleads.com/car-accessories-batteries-in-umm-al-quwain
+Hospitality supplies,Dubai,477,475,269,164,0,https://caravanleads.com/hospitality-supplies-in-dubai
+Hospitality supplies,Ajman,271,268,102,64,0,https://caravanleads.com/hospitality-supplies-in-ajman
+Hospitality supplies,Abu Dhabi,212,209,89,46,0,https://caravanleads.com/hospitality-supplies-in-abu-dhabi
 Trucking & transport,Dubai,424,419,244,295,109,https://caravanleads.com/trucking-transport-in-dubai
 Trucking & transport,Abu Dhabi,208,205,105,131,61,https://caravanleads.com/trucking-transport-in-abu-dhabi
 Trucking & transport,Ajman,111,109,42,71,34,https://caravanleads.com/trucking-transport-in-ajman
-Trucking & transport,Ras Al Khaimah,57,56,15,22,11,
+Trucking & transport,Ras Al Khaimah,57,56,15,22,11,https://caravanleads.com/trucking-transport-in-ras-al-khaimah
 Concrete & blocks,Dubai,241,238,125,92,37,https://caravanleads.com/concrete-blocks-in-dubai
 Concrete & blocks,Abu Dhabi,122,121,44,43,30,https://caravanleads.com/concrete-blocks-in-abu-dhabi
-Concrete & blocks,Ajman,77,77,37,34,19,
-Concrete & blocks,Sharjah,45,44,15,10,7,
+Concrete & blocks,Ajman,77,77,37,34,19,https://caravanleads.com/concrete-blocks-in-ajman
+Concrete & blocks,Sharjah,45,44,15,10,7,https://caravanleads.com/concrete-blocks-in-sharjah
 Used auto parts,Dubai,236,235,49,120,82,https://caravanleads.com/used-auto-parts-in-dubai
 Used auto parts,Abu Dhabi,118,117,22,52,34,https://caravanleads.com/used-auto-parts-in-abu-dhabi
-Used auto parts,Ras Al Khaimah,76,76,12,26,19,
-Used auto parts,Al Ain,67,66,1,21,21,
-Used auto parts,Ajman,56,56,8,30,23,
-Used auto parts,Fujairah,42,42,7,19,13,
+Used auto parts,Ras Al Khaimah,76,76,12,26,19,https://caravanleads.com/used-auto-parts-in-ras-al-khaimah
+Used auto parts,Al Ain,67,66,1,21,21,https://caravanleads.com/used-auto-parts-in-al-ain
+Used auto parts,Ajman,56,56,8,30,23,https://caravanleads.com/used-auto-parts-in-ajman
+Used auto parts,Fujairah,42,42,7,19,13,https://caravanleads.com/used-auto-parts-in-fujairah
 Truck parts,Dubai,415,413,155,186,90,https://caravanleads.com/truck-parts-in-dubai
 Truck parts,Sharjah,132,131,37,62,35,https://caravanleads.com/truck-parts-in-sharjah
 Truck parts,Abu Dhabi,98,98,26,33,19,https://caravanleads.com/truck-parts-in-abu-dhabi
-Truck parts,Ajman,46,46,11,25,16,
+Truck parts,Ajman,46,46,11,25,16,https://caravanleads.com/truck-parts-in-ajman
 Car exporters,Dubai,358,357,189,220,107,https://caravanleads.com/car-exporters-in-dubai
 Car exporters,Sharjah,189,188,67,109,63,https://caravanleads.com/car-exporters-in-sharjah
 Car exporters,Ajman,121,121,63,73,44,https://caravanleads.com/car-exporters-in-ajman
 Car exporters,Abu Dhabi,92,92,38,52,22,https://caravanleads.com/car-exporters-in-abu-dhabi
-Oil & gas equipment,Dubai,360,353,223,110,28,https://caravanleads.com/oil-gas-equipment-in-dubai
-Oil & gas equipment,Abu Dhabi,296,294,190,68,19,https://caravanleads.com/oil-gas-equipment-in-abu-dhabi
-Oil & gas equipment,Sharjah,93,91,55,47,25,https://caravanleads.com/oil-gas-equipment-in-sharjah
-Oil & gas equipment,Ajman,65,65,41,17,2,
+Oil & gas equipment,Dubai,360,353,223,128,48,https://caravanleads.com/oil-gas-equipment-in-dubai
+Oil & gas equipment,Abu Dhabi,296,294,190,85,39,https://caravanleads.com/oil-gas-equipment-in-abu-dhabi
+Oil & gas equipment,Sharjah,93,91,55,48,26,https://caravanleads.com/oil-gas-equipment-in-sharjah
+Oil & gas equipment,Ajman,65,65,41,26,11,https://caravanleads.com/oil-gas-equipment-in-ajman
 Lifts & escalators,Dubai,226,225,127,137,53,https://caravanleads.com/lifts-escalators-in-dubai
-Lifts & escalators,Abu Dhabi,66,66,29,38,24,
-Lifts & escalators,Ajman,62,62,37,34,20,
-Hospitality supplies,Dubai,217,216,138,87,0,https://caravanleads.com/hospitality-supplies-in-dubai
-Hospitality supplies,Abu Dhabi,113,112,51,29,0,https://caravanleads.com/hospitality-supplies-in-abu-dhabi
-Hospitality supplies,Ajman,64,64,30,22,0,
+Lifts & escalators,Abu Dhabi,66,66,29,38,24,https://caravanleads.com/lifts-escalators-in-abu-dhabi
+Lifts & escalators,Ajman,62,62,37,34,20,https://caravanleads.com/lifts-escalators-in-ajman
