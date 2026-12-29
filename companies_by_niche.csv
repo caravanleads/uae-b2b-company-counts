@@ -1,78 +1,94 @@
 niche,niche_slug,companies,with_phone,with_email,with_whatsapp_or_telegram,verified_whatsapp,cities_covered,page
-Building contractors,building-contractors,11689,11592,4215,4429,2536,5,https://caravanleads.com/building-contractors-in-uae
-Advertising agencies,advertising-agencies,8590,8404,3885,2486,45,5,https://caravanleads.com/advertising-agencies-in-uae
-Auto repair & tyres,auto-repair-tyres,8077,8045,1178,3765,2829,9,https://caravanleads.com/auto-repair-tyres-in-uae
-Travel agencies,travel-agencies,7059,6944,2301,3086,1389,5,https://caravanleads.com/travel-agencies-in-uae
-Factories,factories-manufacturers,7036,6978,3555,2952,1601,5,https://caravanleads.com/factories-manufacturers-in-uae
-Fit-out & MEP,fit-out-mep,6776,6722,3108,2040,320,5,https://caravanleads.com/fit-out-mep-in-uae
-Restaurants & cafes,restaurants-cafes,4892,4852,1041,2056,1355,5,https://caravanleads.com/restaurants-cafes-in-uae
-Interior design & decor,interior-design-decor,4738,4672,1777,2634,1614,5,https://caravanleads.com/interior-design-decor-in-uae
-IT companies,it-companies,4072,3869,2399,2219,1011,5,https://caravanleads.com/it-companies-in-uae
-Property services,property-services,3923,3889,1842,2280,1085,5,https://caravanleads.com/property-services-in-uae
-Company setup & PRO,company-setup-pro,3486,3456,1430,2070,1094,5,https://caravanleads.com/company-setup-pro-in-uae
-Facility management,facility-management-cleaning,3237,3218,1358,1838,859,5,https://caravanleads.com/facility-management-cleaning-in-uae
-Events & exhibitions,events-exhibitions,3226,3175,1467,882,0,4,https://caravanleads.com/events-exhibitions-in-uae
-Warehouses & 3PL,warehouses-3pl,3042,2990,1173,1377,737,5,https://caravanleads.com/warehouses-3pl-in-uae
-Study agents,study-abroad-agents,3032,2985,1445,1889,957,3,https://caravanleads.com/study-abroad-agents-in-uae
-Beauty salons & spas,beauty-salons-spas,2979,2953,500,1561,905,5,https://caravanleads.com/beauty-salons-spas-in-uae
-Fashion & apparel,fashion-apparel,2975,2938,589,470,48,5,https://caravanleads.com/fashion-apparel-in-uae
-Freight,freight-forwarders-customs-brokers,2973,2940,1274,1279,717,3,https://caravanleads.com/freight-forwarders-customs-brokers-in-uae
-UAE trading companies,uae-trading-companies,2915,2874,1083,1158,694,5,https://caravanleads.com/uae-trading-companies-in-uae
-Car dealers,car-dealers,2896,2874,635,1462,985,6,https://caravanleads.com/car-dealers-in-uae
-Timber buyers,timber-lumber-buyers,2850,2826,1034,1389,0,0,https://caravanleads.com/timber-lumber-buyers-in-uae
-Fitness & sports clubs,fitness-sports-clubs,2741,2703,876,1726,1069,5,https://caravanleads.com/fitness-sports-clubs-in-uae
-Textiles & uniforms,textiles-uniforms,2734,2712,561,412,0,5,https://caravanleads.com/textiles-uniforms-in-uae
-Engineering consultants,engineering-consultants,2530,2500,1224,741,274,5,https://caravanleads.com/engineering-consultants-in-uae
-Metal fabrication,metal-fabrication-glass,2418,2404,1019,1077,691,5,https://caravanleads.com/metal-fabrication-glass-in-uae
-Perfume & oud,perfume-oud,2380,2349,603,962,546,5,https://caravanleads.com/perfume-oud-in-uae
-Real estate,real-estate-agencies,2316,2290,1272,1518,587,2,https://caravanleads.com/real-estate-agencies-in-uae
-Heavy equipment,heavy-equipment-dealers,2212,2202,912,1203,747,6,https://caravanleads.com/heavy-equipment-dealers-in-uae
-Laundry & dry cleaning,laundry-dry-cleaning,2074,2067,339,965,699,5,https://caravanleads.com/laundry-dry-cleaning-in-uae
-Parts & tyres,auto-parts-tyres-lubricants,1994,1990,418,971,727,8,https://caravanleads.com/auto-parts-tyres-lubricants-in-uae
-Car rental,car-rental-companies,1949,1934,623,1182,697,7,https://caravanleads.com/car-rental-companies-in-uae
-Medical equipment,medical-equipment-clinics,1836,1826,1035,995,316,3,https://caravanleads.com/medical-equipment-clinics-in-uae
-Car wash & detailing,car-wash-detailing,1811,1795,372,993,723,5,https://caravanleads.com/car-wash-detailing-in-uae
-Packaging & printing,packaging-printing,1598,1580,782,862,443,5,https://caravanleads.com/packaging-printing-in-uae
-Auto electrics & audio,auto-electrics-audio,1563,1560,401,850,535,6,https://caravanleads.com/auto-electrics-audio-in-uae
-Supermarkets & groceries,supermarkets-groceries,1552,1549,84,389,340,5,https://caravanleads.com/supermarkets-groceries-in-uae
-Building materials,building-materials,1513,1510,776,670,308,3,https://caravanleads.com/building-materials-in-uae
-Recruitment & staffing,recruitment-staffing,1493,1467,777,723,339,4,https://caravanleads.com/recruitment-staffing-in-uae
-Training centres,training-centres,1380,1365,726,839,376,3,https://caravanleads.com/training-centres-in-uae
-Corporate gifts,corporate-gifts-flowers,1327,1314,465,882,535,5,https://caravanleads.com/corporate-gifts-flowers-in-uae
-Jewellery & watches,jewellery-watches,1236,1228,314,535,264,5,https://caravanleads.com/jewellery-watches-in-uae
-Food & FMCG,food-fmcg,1187,1169,518,488,283,3,https://caravanleads.com/food-fmcg-in-uae
-Joinery & kitchens,joinery-kitchens,1166,1161,395,626,418,5,https://caravanleads.com/joinery-kitchens-in-uae
-Bakeries & sweets,bakeries-sweets,1147,1139,199,561,418,5,https://caravanleads.com/bakeries-sweets-in-uae
-Pet shops & vets,pet-shops-vets,1107,1098,412,744,441,5,https://caravanleads.com/pet-shops-vets-in-uae
-Phones,phone-accessories-dealers,1102,1095,218,671,509,2,https://caravanleads.com/phone-accessories-dealers-in-uae
-Coffee,coffee,1080,1061,314,546,339,5,https://caravanleads.com/coffee-in-uae
-Hotels & apartments,hotels-apartments,1019,1000,389,319,148,5,https://caravanleads.com/hotels-apartments-in-uae
-Hospitality supplies,hospitality-supplies,998,990,471,279,0,3,https://caravanleads.com/hospitality-supplies-in-uae
-Stationery,stationery-office-equipment,982,976,380,478,305,3,https://caravanleads.com/stationery-office-equipment-in-uae
+Restaurants & cafes,restaurants-cafes,19545,19527,1952,3796,2471,8,https://caravanleads.com/restaurants-cafes-in-uae
+Building contractors,building-contractors,10620,10602,3794,3893,2459,8,https://caravanleads.com/building-contractors-in-uae
+Auto repair & tyres,auto-repair-tyres,8225,8220,1243,3907,3357,9,https://caravanleads.com/auto-repair-tyres-in-uae
+Advertising agencies,advertising-agencies,8024,7953,3629,2312,42,7,https://caravanleads.com/advertising-agencies-in-uae
+Travel agencies,travel-agencies,6649,6628,2192,2927,1325,7,https://caravanleads.com/travel-agencies-in-uae
+Fit-out & MEP,fit-out-mep,6573,6562,3029,3353,1754,7,https://caravanleads.com/fit-out-mep-in-uae
+Factories,factories-manufacturers,4615,4599,2267,1843,1019,7,https://caravanleads.com/factories-manufacturers-in-uae
+Interior design & decor,interior-design-decor,4299,4279,1614,2394,1476,5,https://caravanleads.com/interior-design-decor-in-uae
+Lawyers & accountants,lawyers-accountants,4145,4127,2301,2337,935,6,https://caravanleads.com/lawyers-accountants
+IT companies,it-companies,3862,3758,2315,2158,983,5,https://caravanleads.com/it-companies-in-uae
+Home goods,home-goods,3814,3810,1129,1122,461,6,https://caravanleads.com/home-goods
+Property services,property-services,3552,3543,1646,2124,1022,6,https://caravanleads.com/property-services-in-uae
+Textiles & uniforms,textiles-uniforms,3355,3351,421,1301,1038,6,https://caravanleads.com/textiles-uniforms-in-uae
+Fashion & apparel,fashion-apparel,3249,3237,580,1503,1136,7,https://caravanleads.com/fashion-apparel-in-uae
+Facility management,facility-management-cleaning,3146,3144,1321,1933,963,5,https://caravanleads.com/facility-management-cleaning-in-uae
+Events & exhibitions,events-exhibitions,2970,2948,1324,1678,931,5,https://caravanleads.com/events-exhibitions-in-uae
+Beauty salons & spas,beauty-salons-spas,2960,2949,524,1749,1488,6,https://caravanleads.com/beauty-salons-spas-in-uae
+UAE trading companies,uae-trading-companies,2869,2855,1075,1154,692,6,https://caravanleads.com/uae-trading-companies-in-uae
+Timber buyers,timber-lumber-buyers,2850,2826,1034,1389,0,8,https://caravanleads.com/timber-lumber-buyers-in-uae
+Warehouses & 3PL,warehouses-3pl,2776,2766,1097,1273,681,6,https://caravanleads.com/warehouses-3pl-in-uae
+Freight,freight-forwarders-customs-brokers,2772,2768,1198,1212,889,4,https://caravanleads.com/freight-forwarders-customs-brokers-in-uae
+Car dealers,car-dealers,2729,2727,585,1394,945,6,https://caravanleads.com/car-dealers-in-uae
+Industrial supplies,industrial-supplies-mro,2638,2634,1315,1187,494,6,https://caravanleads.com/industrial-supplies-mro
+Company setup & PRO,company-setup-pro,2630,2628,994,1580,872,6,https://caravanleads.com/company-setup-pro-in-uae
+Fitness & sports clubs,fitness-sports-clubs,2604,2595,840,1708,1408,6,https://caravanleads.com/fitness-sports-clubs-in-uae
+Car rental,car-rental-companies,2599,2594,777,1563,1306,7,https://caravanleads.com/car-rental-companies-in-uae
+Metal fabrication,metal-fabrication-glass,2340,2340,978,1056,681,7,https://caravanleads.com/metal-fabrication-glass-in-uae
+Engineering consultants,engineering-consultants,2306,2300,1091,687,266,7,https://caravanleads.com/engineering-consultants-in-uae
+Real estate,real-estate-agencies,2260,2253,1252,1499,860,2,https://caravanleads.com/real-estate-agencies-in-uae
+Perfume & oud,perfume-oud,2248,2239,570,1201,959,6,https://caravanleads.com/perfume-oud-in-uae
+Laundry & dry cleaning,laundry-dry-cleaning,1975,1974,285,903,669,5,https://caravanleads.com/laundry-dry-cleaning-in-uae
+Parts & tyres,auto-parts-tyres-lubricants,1893,1893,364,936,776,8,https://caravanleads.com/auto-parts-tyres-lubricants-in-uae
+Study agents,study-abroad-agents,1818,1811,746,1086,855,3,https://caravanleads.com/study-abroad-agents-in-uae
+HVAC & refrigeration,hvac-refrigeration,1804,1801,567,643,246,6,https://caravanleads.com/hvac-refrigeration
+Heavy equipment,heavy-equipment-dealers,1724,1721,618,926,723,5,https://caravanleads.com/heavy-equipment-dealers-in-uae
+Car wash & detailing,car-wash-detailing,1671,1670,322,908,670,5,https://caravanleads.com/car-wash-detailing-in-uae
+Medical equipment,medical-equipment-clinics,1625,1622,895,888,449,4,https://caravanleads.com/medical-equipment-clinics-in-uae
+Supermarkets & groceries,supermarkets-groceries,1533,1533,79,383,336,6,https://caravanleads.com/supermarkets-groceries-in-uae
+Packaging & printing,packaging-printing,1498,1496,731,819,428,6,https://caravanleads.com/packaging-printing-in-uae
+Auto electrics & audio,auto-electrics-audio,1425,1424,351,779,499,6,https://caravanleads.com/auto-electrics-audio-in-uae
+Training centres,training-centres,1320,1314,701,811,361,4,https://caravanleads.com/training-centres-in-uae
+Building materials,building-materials,1313,1311,649,584,338,4,https://caravanleads.com/building-materials-in-uae
+Marine equipment,marine-equipment,1294,1291,341,192,0,5,https://caravanleads.com/marine-equipment
+Corporate gifts,corporate-gifts-flowers,1235,1233,433,833,516,5,https://caravanleads.com/corporate-gifts-flowers-in-uae
+Jewellery & watches,jewellery-watches,1185,1183,310,639,487,5,https://caravanleads.com/jewellery-watches-in-uae
+Joinery & kitchens,joinery-kitchens,1131,1131,382,609,407,6,https://caravanleads.com/joinery-kitchens-in-uae
+Recruitment & staffing,recruitment-staffing,1115,1109,561,551,271,4,https://caravanleads.com/recruitment-staffing-in-uae
+Bakeries & sweets,bakeries-sweets,1113,1112,193,549,485,7,https://caravanleads.com/bakeries-sweets-in-uae
+Printing equipment,printing-equipment,1086,1086,322,181,1,4,https://caravanleads.com/printing-equipment
+Chemicals,chemicals,1071,1067,598,494,241,6,https://caravanleads.com/chemicals
+Hotels & apartments,hotels-apartments,993,985,387,313,143,5,https://caravanleads.com/hotels-apartments-in-uae
+Pet shops & vets,pet-shops-vets,975,971,378,680,401,5,https://caravanleads.com/pet-shops-vets-in-uae
 Car importers,car-importers,956,946,325,587,346,4,https://caravanleads.com/car-importers-in-uae
-Machine shops & CNC,machine-shops-cnc,931,929,287,433,333,4,https://caravanleads.com/machine-shops-cnc-in-uae
-Oil & gas equipment,oil-gas-equipment,845,834,523,296,130,4,https://caravanleads.com/oil-gas-equipment-in-uae
-Trucking & transport,trucking-transport,838,827,416,526,220,4,https://caravanleads.com/trucking-transport-in-uae
-Car exporters,car-exporters,836,834,380,488,261,4,https://caravanleads.com/car-exporters-in-uae
-Water treatment,water-treatment,825,822,402,442,225,4,https://caravanleads.com/water-treatment-in-uae
-Fruit,fruit-vegetable-wholesale,814,803,200,313,226,4,https://caravanleads.com/fruit-vegetable-wholesale-in-uae
-Electrical,electrical-lighting-wholesale,797,795,354,402,212,4,https://caravanleads.com/electrical-lighting-wholesale-in-uae
-Car accessories,car-accessories-batteries,783,781,90,404,327,8,https://caravanleads.com/car-accessories-batteries-in-uae
-Scrap metal & recycling,scrap-metal-recycling,771,766,233,340,221,4,https://caravanleads.com/scrap-metal-recycling-in-uae
-Real estate developers,real-estate-developers,751,742,392,413,145,2,https://caravanleads.com/real-estate-developers-in-uae
-Truck parts,truck-parts,740,737,239,321,174,4,https://caravanleads.com/truck-parts-in-uae
-Opticians,opticians,737,735,137,342,262,5,https://caravanleads.com/opticians-in-uae
-Used auto parts,used-auto-parts,652,649,108,295,214,6,https://caravanleads.com/used-auto-parts-in-uae
-Computers & IT hardware,computers-it-hardware,597,591,247,356,192,3,https://caravanleads.com/computers-it-hardware-in-uae
-Generators & UPS,generators-ups,573,569,306,295,156,3,https://caravanleads.com/generators-ups-in-uae
-Concrete & blocks,concrete-blocks,523,518,237,198,103,4,https://caravanleads.com/concrete-blocks-in-uae
-Electronics & appliances,electronics-appliances,502,499,244,242,98,2,https://caravanleads.com/electronics-appliances-in-uae
-Lubricants,lubricants,500,498,248,284,140,3,https://caravanleads.com/lubricants-in-uae
-Footwear & leather goods,footwear-leather-goods,486,483,167,249,157,4,https://caravanleads.com/footwear-leather-goods-in-uae
-Sporting goods,sporting-goods,463,461,174,242,141,4,https://caravanleads.com/sporting-goods-in-uae
-Furniture,furniture-importers-showrooms,431,429,201,288,151,3,https://caravanleads.com/furniture-importers-showrooms-in-uae
-Lifts & escalators,lifts-escalators,373,371,199,218,104,3,https://caravanleads.com/lifts-escalators-in-uae
-Telecom,telecom,342,340,204,147,63,2,https://caravanleads.com/telecom-in-uae
-Cosmetics,cosmetics,224,219,95,121,60,1,https://caravanleads.com/cosmetics-in-uae
-Plastics & polymers,plastics-polymers,184,183,103,65,26,1,https://caravanleads.com/plastics-polymers-in-uae
-Beverages,beverages,110,108,39,40,23,1,https://caravanleads.com/beverages-in-uae
+Food & FMCG,food-fmcg,938,934,378,399,291,4,https://caravanleads.com/food-fmcg-in-uae
+Phones,phone-accessories-dealers,917,916,135,555,514,3,https://caravanleads.com/phone-accessories-dealers-in-uae
+Stationery,stationery-office-equipment,901,900,333,434,287,4,https://caravanleads.com/stationery-office-equipment-in-uae
+Coffee,coffee,874,873,221,438,294,6,https://caravanleads.com/coffee-in-uae
+PPE & fire safety,ppe-fire-safety,822,822,502,391,148,4,https://caravanleads.com/ppe-fire-safety
+Trucking & transport,trucking-transport,806,803,403,519,215,5,https://caravanleads.com/trucking-transport-in-uae
+Car accessories,car-accessories-batteries,772,772,87,398,324,7,https://caravanleads.com/car-accessories-batteries-in-uae
+Water treatment,water-treatment,766,764,362,409,214,5,https://caravanleads.com/water-treatment-in-uae
+Scrap metal & recycling,scrap-metal-recycling,736,735,223,325,210,5,https://caravanleads.com/scrap-metal-recycling-in-uae
+Machine shops & CNC,machine-shops-cnc,728,728,228,339,265,5,https://caravanleads.com/machine-shops-cnc-in-uae
+Oil & gas equipment,oil-gas-equipment,716,712,446,238,106,3,https://caravanleads.com/oil-gas-equipment-in-uae
+CCTV & security,cctv-security-dealers,709,708,405,433,276,5,https://caravanleads.com/cctv-security-dealers-in-uae
+Stone & marble,stone-marble,703,702,193,115,0,4,https://caravanleads.com/stone-marble
+Opticians,opticians,701,701,122,325,293,5,https://caravanleads.com/opticians-in-uae
+Electrical,electrical-lighting-wholesale,696,696,302,346,182,5,https://caravanleads.com/electrical-lighting-wholesale-in-uae
+Real estate developers,real-estate-developers,650,648,353,365,119,2,https://caravanleads.com/real-estate-developers-in-uae
+Fruit,fruit-vegetable-wholesale,643,642,124,232,175,3,https://caravanleads.com/fruit-vegetable-wholesale-in-uae
+Hospitality supplies,hospitality-supplies,591,589,280,351,198,4,https://caravanleads.com/hospitality-supplies-in-uae
+Computers & IT hardware,computers-it-hardware,582,582,272,356,236,4,https://caravanleads.com/computers-it-hardware-in-uae
+Fuel stations,fuel-stations-equipment,561,560,124,49,0,4,https://caravanleads.com/fuel-stations-equipment
+Car exporters,car-exporters,472,472,174,282,156,2,https://caravanleads.com/car-exporters-in-uae
+Generators & UPS,generators-ups,424,424,204,202,115,4,https://caravanleads.com/generators-ups-in-uae
+Electronics & appliances,electronics-appliances,415,413,196,208,90,2,https://caravanleads.com/electronics-appliances-in-uae
+Furniture,furniture-importers-showrooms,413,413,192,275,201,4,https://caravanleads.com/furniture-importers-showrooms-in-uae
+Motorcycles & tricycles,motorcycles-tricycles,400,400,70,189,152,3,https://caravanleads.com/motorcycles-tricycles
+Footwear & leather goods,footwear-leather-goods,375,373,117,186,120,3,https://caravanleads.com/footwear-leather-goods-in-uae
+Concrete & blocks,concrete-blocks,375,375,146,136,81,4,https://caravanleads.com/concrete-blocks-in-uae
+Lubricants,lubricants,354,353,171,196,121,3,https://caravanleads.com/lubricants-in-uae
+Lifts & escalators,lifts-escalators,352,352,188,209,100,2,https://caravanleads.com/lifts-escalators-in-uae
+Sporting goods,sporting-goods,345,344,113,182,113,3,https://caravanleads.com/sporting-goods-in-uae
+Used auto parts,used-auto-parts,330,330,40,153,120,3,https://caravanleads.com/used-auto-parts-in-uae
+Truck parts,truck-parts,314,313,93,124,76,3,https://caravanleads.com/truck-parts-in-uae
+Paints & coatings,paints-coatings,276,276,65,109,81,3,https://caravanleads.com/paints-coatings
+Telecom,telecom,265,264,154,117,54,2,https://caravanleads.com/telecom-in-uae
+Sanitaryware & plumbing,sanitaryware-plumbing,195,195,54,82,51,3,https://caravanleads.com/sanitaryware-plumbing
+Cosmetics,cosmetics,192,191,75,107,77,1,https://caravanleads.com/cosmetics-in-uae
+Hair & wigs,hair-wigs,144,144,34,84,73,1,https://caravanleads.com/hair-wigs
+Plastics & polymers,plastics-polymers,114,114,62,41,19,2,https://caravanleads.com/plastics-polymers-in-uae
+Beverages,beverages,87,87,30,34,21,1,https://caravanleads.com/beverages-in-uae
+Batteries,batteries,60,60,19,37,23,6,https://caravanleads.com/batteries

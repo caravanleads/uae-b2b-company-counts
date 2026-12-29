@@ -1,12 +1,12 @@
 # UAE business counts by niche and emirate (December 2026)
 
-How many companies are listed in the United Arab Emirates, niche by niche and city by city? This repository answers that with numbers only: **165,492 companies in 77 niches**, collected October to December 2026 for the [Caravan Leads](https://caravanleads.com) catalogue.
+How many companies are listed in the United Arab Emirates, niche by niche and city by city? This repository answers that with numbers only: **185,691 companies in 93 niches**, collected October to December 2026 for the [Caravan Leads](https://caravanleads.com) catalogue.
 
-**Contact coverage across the 77 niches:** 163,699 records carry a phone number, 60,714 publish an email, 74,876 have WhatsApp or Telegram on record, and 38,568 WhatsApp numbers are marked verified.
+**Contact coverage across the 93 niches:** 185,126 records carry a phone number, 62,315 publish an email, 82,497 have WhatsApp or Telegram on record, and 48,752 WhatsApp numbers are marked verified.
 
-**Where the companies are.** Dubai 82,891, Ajman 32,030, Abu Dhabi 26,134, Sharjah 10,059, Ras Al Khaimah 7,526, Al Ain 1,390 (a company that works in several niches is counted once per niche).
+**Where the companies are.** Dubai 97,482, Abu Dhabi 29,531, Sharjah 22,635, Ajman 14,907, Ras Al Khaimah 8,032, Fujairah 2,548 (a company that works in several niches is counted once per niche).
 
-**Largest niches:** building contractors 11,689, advertising agencies 8,590, auto repair and tyres 8,077, travel agencies 7,059, factories 7,036, fit-out and MEP 6,776.
+**Largest niches:** restaurants and cafes 19,545, building contractors 10,620, auto repair and tyres 8,225, advertising agencies 8,024, travel agencies 6,649, fit-out and MEP 6,573.
 
 ## Selling to the UAE?
 
@@ -15,7 +15,7 @@ How many companies are listed in the United Arab Emirates, niche by niche and ci
 ## Files
 
 - `companies_by_niche.csv` has one row per niche: companies, with phone, with email, with WhatsApp or Telegram, verified WhatsApp, cities covered, and the matching page on the site.
-- `companies_by_city.csv` has one row per niche and city (328 rows).
+- `companies_by_city.csv` has one row per niche and city (433 rows).
 
 There are no company names, phone numbers, emails or addresses here, only counts. Licence: [CC BY 4.0](LICENSE). Please cite as in [CITATION.cff](CITATION.cff).
 
