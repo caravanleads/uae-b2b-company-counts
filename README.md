@@ -8,6 +8,10 @@ How many companies are listed in the United Arab Emirates, niche by niche and ci
 
 **Largest niches:** building contractors 11,689, advertising agencies 8,590, auto repair and tyres 8,077, travel agencies 7,059, factories 7,036, fit-out and MEP 6,776.
 
+## Selling to the UAE?
+
+[Find buyers for your product](https://caravanleads.com/find-buyers): ready lists of UAE importers, distributors and shops. Common starting points are [spare parts and tyres](https://caravanleads.com/find-buyers#spare-parts), [building materials](https://caravanleads.com/find-buyers#building-materials) and [restaurant supplies](https://caravanleads.com/find-buyers#restaurants).
+
 ## Files
 
 - `companies_by_niche.csv` has one row per niche: companies, with phone, with email, with WhatsApp or Telegram, verified WhatsApp, cities covered, and the matching page on the site.
