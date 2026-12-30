@@ -2,7 +2,7 @@
 
 How many companies are listed in the United Arab Emirates, niche by niche and city by city? This repository answers that with numbers only: **185,691 companies in 93 niches**, collected October to December 2026 for the [Caravan Leads](https://caravanleads.com) catalogue.
 
-**Contact coverage across the 93 niches:** 185,126 records carry a phone number, 62,315 publish an email, 82,497 have WhatsApp or Telegram on record, and 48,752 WhatsApp numbers are marked verified.
+**Contact coverage across the 93 niches:** 185,126 records carry a phone number, 62,315 publish an email, 91,140 have WhatsApp or Telegram on record, and 61,246 WhatsApp numbers are marked verified.
 
 **Where the companies are.** Dubai 97,482, Abu Dhabi 29,531, Sharjah 22,635, Ajman 14,907, Ras Al Khaimah 8,032, Fujairah 2,548 (a company that works in several niches is counted once per niche).
 
